@@ -28,8 +28,8 @@ url = "https://github.com/yigal100"
 [[links]]
 icon = "linkedin"
 label = "LinkedIn"
-handle = "in/yigal"
-url = "https://www.linkedin.com/in/yigal-chripun/"
+handle = "in/yigalchripun"
+url = "https://www.linkedin.com/in/yigalchripun/"
 
 # [[links]]
 # icon = "x"
@@ -37,12 +37,12 @@ url = "https://www.linkedin.com/in/yigal-chripun/"
 # handle = "@yigal100"
 # url = "https://x.com/yigal100"
 
-# [[links]]
-# icon = "devdotto"
-# filename = "dev"
-# label = "Reading"
-# handle = "ITNEXT"
-# url = "https://itnext.io"
+[[links]]
+icon = "devdotto"
+filename = "dev"
+label = "DEV"
+handle = "yigal100"
+url = "https://dev.to/yigal100"
 
 # [[links]]
 # icon = "discord"
