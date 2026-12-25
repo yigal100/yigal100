@@ -3,10 +3,8 @@ gh = "latest"
 markdownlint-cli2 = "latest"
 git-cliff = "latest"
 act = "latest"
-python = "3.12"
+python = "3.15"
 uv = "latest"
-ruff = "latest"
-ty = "latest"
 
 [deps.uv]
 auto = true
@@ -131,7 +129,7 @@ depends = ["lint", "lint:md", "typecheck"]
 
 [tasks.lint]
 description = "Lint Python code with ruff"
-run = "ruff check ."
+run = "uv run ruff check ."
 
 [tasks."lint:md"]
 description = "Lint markdown files with markdownlint-cli2"
@@ -139,11 +137,11 @@ run = "markdownlint-cli2 '**/*.md'"
 
 [tasks.fmt]
 description = "Format Python code with ruff"
-run = "ruff format ."
+run = "uv format"
 
 [tasks.typecheck]
 description = "Type check Python code with ty"
-run = "ty check"
+run = "uv check"
 
 [tasks.changelog]
 description = "Generate CHANGELOG.md from Conventional Commits"
